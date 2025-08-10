@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: linear-gradient(to right, #667eea, #764ba2);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+  width: 90%;
+  max-width: 500px;
+  text-align: center;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 15px;
+  font-size: 28px;
+}
+
+#timer {
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #ff5252;
+}
+
+#question {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #444;
+}
+
+#options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.option-btn {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #e3e3e3;
+  transition: background 0.3s;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.option-btn:hover {
+  background: #d1c4e9;
+}
+
+.option-btn.correct {
+  background-color: #c8e6c9;
+  color: #2e7d32;
+}
+
+.option-btn.wrong {
+  background-color: #ffcdd2;
+  color: #c62828;
+}
+
+#next-btn {
+  padding: 10px 20px;
+  background: #6200ea;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+#next-btn:hover {
+  background: #4527a0;
+}
+
+.hidden {
+  display: none;
+}
+
+#result-container h2 {
+  color: #333;
+}
+
+#result-container p {
+  font-size: 18px;
+  color: #444;
+}
+
+
+
